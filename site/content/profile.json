@@ -1,0 +1,13 @@
+{
+  "name": "Rich",
+  "email": "you@example.com",
+  "github": "https://github.com/RichLou2012",
+  "tagline": {
+    "zh": "用 vibe coding 做工具和游戏",
+    "en": "Building tools & games with vibe coding"
+  },
+  "bio": {
+    "zh": "Vibe coding 爱好者。用 AI 加速从想法到原型的过程。喜欢做小巧、有趣、能解决具体问题的应用。",
+    "en": "Vibe coding enthusiast. I use AI to accelerate the path from idea to prototype. I love building small, fun apps that solve concrete problems."
+  }
+}

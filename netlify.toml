@@ -1,0 +1,22 @@
+# Netlify 部署配置
+# 每次推 main：先跑 build.js 生成 apps.json + 详情页，再发布 site 目录
+[build]
+  command = "node build.js"
+  publish = "site"
+
+# 自定义 404
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+# 缓存策略：assets 长期缓存，content 不缓存
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

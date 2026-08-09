@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rich 的主页</title>
+  <meta name="description" content="Rich 的个人主页 —— 用 vibe coding 做的工具和游戏。" />
+  <meta property="og:title" content="Rich 的主页" />
+  <meta property="og:description" content="用 vibe coding 做的工具和游戏" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-default.svg" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <!-- ===== Nav ===== -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">Rich</a>
+      <div class="nav-links">
+        <a href="index.html" class="active" data-i18n="nav_home">首页</a>
+        <a href="now.html" data-i18n="nav_now">现在</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="切换主题">🌙</button>
+        <button id="lang-toggle" class="lang-toggle" aria-label="切换语言">EN</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero" data-needs-profile>
+    <div class="container">
+      <p class="hero-eyebrow" data-profile-eyebrow data-i18n="hero_eyebrow">你好，我是</p>
+      <h1 class="hero-name" data-profile-name>Rich</h1>
+      <p class="hero-tagline" data-profile-tagline data-i18n="hero_tagline">用 vibe coding 做工具和游戏</p>
+      <p class="hero-intro" data-i18n="hero_intro">这里是我用 AI 辅助快速构建的应用。挑一个试试 ↓</p>
+    </div>
+  </header>
+
+  <main class="container" data-needs-apps>
+
+    <!-- ===== App grid ===== -->
+    <section>
+      <h2 class="section-title" data-i18n="section_apps">我的应用</h2>
+
+      <div class="tabs" role="tablist">
+        <button class="tab active" data-tab="all" data-i18n="tab_all">全部</button>
+        <button class="tab" data-tab="tool" data-i18n="tab_tools">工具</button>
+        <button class="tab" data-tab="game" data-i18n="tab_games">游戏</button>
+      </div>
+
+      <div class="app-grid" data-app-grid aria-live="polite">
+        <!-- JS 渲染 -->
+      </div>
+
+      <p class="empty-state" data-app-empty hidden data-i18n="app_empty">还没有这个类别的应用。</p>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section data-needs-profile>
+      <h2 class="section-title" data-i18n="about_title">关于</h2>
+      <div class="about-block">
+        <p data-profile-bio data-i18n="about_text">Vibe coding 爱好者。用 AI 加速从想法到原型的过程。喜欢做小巧、有趣、能解决具体问题的应用。</p>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section>
+      <h2 class="section-title" data-i18n="contact_title">联系</h2>
+      <div class="socials">
+        <a class="social-link" id="contact-email" href="#" data-i18n="contact_email">邮件</a>
+        <a class="social-link" id="contact-github" href="#" target="_blank" rel="noopener" data-i18n="contact_github">GitHub</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer">© 2026 Rich · 用 vibe coding 制作</p>
+  </footer>
+
+  <script src="assets/main.js"></script>
+  <script>
+    // 注入联系方式（profile 加载后）
+    document.addEventListener("DOMContentLoaded", async () => {
+      try {
+        const r = await fetch("content/profile.json");
+        const p = await r.json();
+        document.getElementById("contact-email").href = "mailto:" + p.email;
+        document.getElementById("contact-github").href = p.github;
+      } catch (e) { /* silent */ }
+    });
+  </script>
+</body>
+</html>

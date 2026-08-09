@@ -1,0 +1,90 @@
+{
+  "zh": {
+    "site_title": "Rich 的主页",
+    "brand": "Rich",
+    "nav_home": "首页",
+    "nav_now": "现在",
+    "theme_toggle": "🌙",
+    "theme_toggle_aria": "切换主题",
+    "lang_toggle": "EN",
+    "lang_toggle_aria": "切换语言",
+
+    "hero_eyebrow": "你好，我是",
+    "hero_name": "Rich",
+    "hero_tagline": "用 vibe coding 做工具和游戏",
+    "hero_intro": "这里是我用 AI 辅助快速构建的应用。挑一个试试 ↓",
+
+    "section_apps": "我的应用",
+    "tab_all": "全部",
+    "tab_tools": "工具",
+    "tab_games": "游戏",
+    "app_empty": "还没有这个类别的应用。",
+
+    "about_title": "关于",
+    "about_text": "Vibe coding 爱好者。用 AI 加速从想法到原型的过程。喜欢做小巧、有趣、能解决具体问题的应用。",
+
+    "contact_title": "联系",
+    "contact_email": "邮件",
+    "contact_github": "GitHub",
+
+    "now_title": "现在在做什么",
+    "now_intro": "这个页面高频更新 —— 类似 Derek Sivers 的 now 页。",
+    "now_section_doing": "正在做",
+    "now_section_learning": "正在学",
+    "now_section_thinking": "在想",
+
+    "footer": "© 2026 Rich · 用 vibe coding 制作",
+
+    "404_title": "页面走丢了",
+    "404_text": "你访问的页面不存在。",
+    "404_back": "← 回到首页",
+
+    "back": "← 返回首页",
+    "try_demo": "试玩 Demo",
+    "view_source": "查看源码"
+  },
+  "en": {
+    "site_title": "Rich's Homepage",
+    "brand": "Rich",
+    "nav_home": "Home",
+    "nav_now": "Now",
+    "theme_toggle": "☀️",
+    "theme_toggle_aria": "Toggle theme",
+    "lang_toggle": "中",
+    "lang_toggle_aria": "Toggle language",
+
+    "hero_eyebrow": "Hi, I'm",
+    "hero_name": "Rich",
+    "hero_tagline": "Building tools & games with vibe coding",
+    "hero_intro": "These are apps I've shipped fast with AI assistance. Pick one and try it ↓",
+
+    "section_apps": "My Apps",
+    "tab_all": "All",
+    "tab_tools": "Tools",
+    "tab_games": "Games",
+    "app_empty": "No apps in this category yet.",
+
+    "about_title": "About",
+    "about_text": "Vibe coding enthusiast. I use AI to accelerate the path from idea to prototype. I love building small, fun apps that solve concrete problems.",
+
+    "contact_title": "Contact",
+    "contact_email": "Email",
+    "contact_github": "GitHub",
+
+    "now_title": "What I'm doing now",
+    "now_intro": "This page is updated often — a Derek Sivers-style now page.",
+    "now_section_doing": "Doing",
+    "now_section_learning": "Learning",
+    "now_section_thinking": "Thinking about",
+
+    "footer": "© 2026 Rich · Made with vibe coding",
+
+    "404_title": "Page not found",
+    "404_text": "The page you're looking for doesn't exist.",
+    "404_back": "← Back to home",
+
+    "back": "← Back to home",
+    "try_demo": "Try Demo",
+    "view_source": "View source"
+  }
+}

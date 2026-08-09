@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Netlify
+.netlify/
+
+# 不要把 build 产物 commit（Netlify 部署时会重新生成）
+# 但保留在本地用于预览 —— 这里不忽略 site/content/apps.json 和 site/apps/
+# 因为它们可以 commit 作为 fallback

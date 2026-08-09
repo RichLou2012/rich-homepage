@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>现在 · Rich 的主页</title>
+  <meta name="description" content="Rich 现在在做什么 —— 高频更新的 now 页。" />
+  <meta property="og:title" content="现在 · Rich 的主页" />
+  <meta property="og:description" content="Rich 现在在做什么" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">Rich</a>
+      <div class="nav-links">
+        <a href="index.html" data-i18n="nav_home">首页</a>
+        <a href="now.html" class="active" data-i18n="nav_now">现在</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="切换主题">🌙</button>
+        <button id="lang-toggle" class="lang-toggle" aria-label="切换语言">EN</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section>
+      <h2 class="section-title" data-i18n="now_title">现在在做什么</h2>
+      <p style="color: var(--text-dim); margin-bottom: var(--space-5);" data-i18n="now_intro">
+        这个页面高频更新 —— 类似 Derek Sivers 的 now 页。
+      </p>
+
+      <div class="now-content">
+
+        <div data-lang-only="zh">
+          <p><strong>正在做：</strong></p>
+          <ul>
+            <li>搭建这个个人主页（净静态站点 + Netlify）</li>
+            <li>把 vibe coding 出来的几个 app 整理上线</li>
+          </ul>
+
+          <p><strong>正在学：</strong></p>
+          <ul>
+            <li>WebGPU 基础</li>
+            <li>更好的提示工程（vibe coding 本身就是学习）</li>
+          </ul>
+
+          <p><strong>在想：</strong></p>
+          <ul>
+            <li>个人主页要不要加 changelog（app 更新动态）</li>
+            <li>游戏类 app 和工具类 app 该不该分开展示</li>
+          </ul>
+
+          <p style="margin-top: var(--space-5);"><time>最后更新：2026-08-09</time></p>
+        </div>
+
+        <div data-lang-only="en" hidden>
+          <p><strong>Doing:</strong></p>
+          <ul>
+            <li>Building this homepage (pure static + Netlify)</li>
+            <li>Shipping a few vibe-coded apps onto it</li>
+          </ul>
+
+          <p><strong>Learning:</strong></p>
+          <ul>
+            <li>WebGPU basics</li>
+            <li>Better prompt engineering (vibe coding IS the practice)</li>
+          </ul>
+
+          <p><strong>Thinking about:</strong></p>
+          <ul>
+            <li>Should the homepage have a changelog?</li>
+            <li>Should game apps and tool apps be displayed separately?</li>
+          </ul>
+
+          <p style="margin-top: var(--space-5);"><time>Last updated: 2026-08-09</time></p>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer">© 2026 Rich · 用 vibe coding 制作</p>
+  </footer>
+
+  <script src="assets/main.js"></script>
+  <script>
+    // now 页：按 lang 切换显示 data-lang-only 块
+    function applyLangBlocks() {
+      const lang = localStorage.getItem("rh:lang") || "zh";
+      document.querySelectorAll("[data-lang-only]").forEach(el => {
+        el.hidden = el.getAttribute("data-lang-only") !== lang;
+      });
+    }
+    document.addEventListener("DOMContentLoaded", applyLangBlocks);
+    // listen for lang toggle clicks
+    document.getElementById("lang-toggle").addEventListener("click", () => {
+      setTimeout(applyLangBlocks, 0);
+    });
+  </script>
+</body>
+</html>

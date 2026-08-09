@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>示例工具 · Rich 的主页</title>
+  <meta name="description" content="一个还在开发中的工具 app 占位，等真实 app 替换。" />
+  <meta property="og:title" content="示例工具" />
+  <meta property="og:description" content="一个还在开发中的工具 app 占位，等真实 app 替换。" />
+  <meta property="og:image" content="../images/example-og.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="../index.html" class="brand">Rich</a>
+      <div class="nav-links">
+        <a href="../index.html" data-i18n="nav_home">首页</a>
+        <a href="../now.html" data-i18n="nav_now">现在</a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="切换主题">🌙</button>
+        <button class="lang-toggle" id="lang-toggle" aria-label="切换语言">EN</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container detail">
+    <a href="../index.html" class="back-link" data-i18n="back">← 返回首页</a>
+    <h1>示例工具</h1>
+    <p class="lead">一个还在开发中的工具 app 占位，等真实 app 替换。</p>
+
+    <div class="meta">
+      <span class="badge badge-wip">wip</span>
+      <span class="badge">tool</span>
+      <span class="badge badge-stack">TypeScript</span> <span class="badge badge-stack">React</span> <span class="badge badge-stack">Vite</span>
+      <span class="badge badge-platform">Web</span>
+    </div>
+
+    <p><a class="cta" href="https://example.com" target="_blank" rel="noopener">试玩 Demo →</a></p>
+    <p><a class="cta-secondary" href="https://github.com/rich/example-tool" target="_blank" rel="noopener">查看源码</a></p>
+
+    <section class="long-description">
+      <p>这是 <code>apps/_example-tool.md</code> 的占位示例，用于：</p>
+<ul>
+<li>验证 <code>build.js</code> 的 frontmatter 解析</li>
+<li>让首页在真实 app 添加前至少有一张卡片可显示</li>
+<li>演示 12 个字段如何落地到 HTML 详情页</li>
+<li>功能 1</li>
+<li>功能 2</li>
+<li>功能 3</li>
+</ul>
+<p>占位说明 —— 替换为真实 app 时删除。</p>
+    </section>
+
+    
+    <section class="gallery">
+      <img src="../images/example-1.png" alt="示例工具" loading="lazy" />
+<img src="../images/example-2.png" alt="示例工具" loading="lazy" />
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Rich · 用 vibe coding 制作</p>
+  </footer>
+
+  <script src="../assets/main.js"></script>
+</body>
+</html>
